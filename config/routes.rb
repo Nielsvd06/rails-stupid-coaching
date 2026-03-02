@@ -11,4 +11,11 @@ Rails.application.routes.draw do
 
   # Defines the root path route ("/")
   # root "posts#index"
+
+  # get the ask page:
+  get "ask", to: "questions#ask"
+
+  # get the answer page:
+  get "answer", to: "questions#answer"
+
 end
